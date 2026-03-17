@@ -12,3 +12,22 @@ sudo systemctl enable ufw
 sudo ufw status  # Check ufw settings afterwards
 ```
 
+current setup
+
+ sudo ufw status
+Status: active
+
+To                         Action      From
+--                         ------      ----
+3264/tcp                   LIMIT       Anywhere                  
+8006                       ALLOW       Anywhere                  
+80/tcp                     ALLOW       Anywhere                  
+443                        ALLOW       Anywhere                  
+3264/tcp (v6)              LIMIT       Anywhere (v6)             
+8006 (v6)                  ALLOW       Anywhere (v6)             
+80/tcp (v6)                ALLOW       Anywhere (v6)             
+443 (v6)                   ALLOW       Anywhere (v6)             
+
+53                         ALLOW OUT   Anywhere                  
+53 (v6)                    ALLOW OUT   Anywhere (v6) 
+
